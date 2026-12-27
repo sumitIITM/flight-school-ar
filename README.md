@@ -5,10 +5,10 @@ Point a phone at the printed guidebook cover and the exploded drone lifts off th
 ## Run it on this Mac
 Double-click `Open on this Mac.command`, in the folder above this one. It opens in your browser, and the camera button uses the Mac's webcam.
 
-## Put it online with GitHub Pages
-1. The files in this folder go in a public GitHub repository, with `index.html` at the top level.
-2. In the repository, open Settings > Pages, choose the `main` branch and `/ (root)`, then Save.
-3. Open the https link on your phone, tap **Open the camera**, allow it, and fit the whole cover in the frame.
+## Online
+Live at https://sumitiitm.github.io/flight-school-ar/ and hosted with GitHub Pages from https://github.com/sumitIITM/flight-school-ar
+
+Open the link on a phone, tap **Open the camera**, allow it, and fit the whole cover in the frame. To update the site, upload the changed files to that repository. The link stays the same.
 
 ## What each file does
 - `index.html`: the whole experience. All English and Hindi text sits near the top, under WORDS.
